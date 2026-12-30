@@ -5,15 +5,15 @@
 <p align="center">
   <a href="mailto:alliouaneadlen619@gmail.com">PERSONAL EMAIL</a>
   &nbsp;·&nbsp;
-  <a href="mailto:[UNIVERSITY_EMAIL]">UNIVERSITY EMAIL</a>
+  <a href="mailto:na_alliouane@esi.dz">UNIVERSITY EMAIL</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Adlen1">GITHUB</a>
   &nbsp;·&nbsp;
-  <a href="[LINKEDIN_URL]">LINKEDIN</a>
+  <a href="https://www.linkedin.com/in/adlen-alliouane-4905352b8/">LINKEDIN</a>
   &nbsp;·&nbsp;
-  <a href="[RESEARCHGATE_URL]">RESEARCHGATE</a>
+  <a href="https://www.researchgate.net/profile/Adlen-Alliouane">RESEARCHGATE</a>
   &nbsp;·&nbsp;
-  <a href="[KAGGLE_URL]">KAGGLE</a>
+  <a href="https://www.kaggle.com/deltaagent">KAGGLE</a>
 </p>
 
 <p align="center">
