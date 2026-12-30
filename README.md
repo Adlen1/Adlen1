@@ -67,17 +67,16 @@ Quantum algorithms, QAOA, and optimization on quantum hardware.
 I value rigorous experimentation, reproducible thinking, and the willingness to question assumptions. I want to keep learning across disciplines, collaborate on difficult problems, and turn research into things that can be used.
 
 ### `04 / EXPERIENCE & COMMUNITY`
+<details>
+<summary><b>Vice President — School of AI Algiers</b> · 2026–Present</summary>
+
+Co-leading technical direction, research-oriented initiatives, workshops, and peer learning.
+</details>
 
 <details>
 <summary><b>AI Research Intern — CERIST</b> · Jul–Sep 2026</summary>
 
 Explainable wildfire risk forecasting, multi-source spatiotemporal data, and ML workflows for decision support.
-</details>
-
-<details>
-<summary><b>Vice President — School of AI Algiers</b> · 2026–2027</summary>
-
-Co-leading technical direction, research-oriented initiatives, workshops, and peer learning.
 </details>
 
 <details>
